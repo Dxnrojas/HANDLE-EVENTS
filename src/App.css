@@ -1,0 +1,53 @@
+/* src/App.css */
+:root {
+  --bg: #0b0f14;
+  --fg: #e8eef6;
+  --muted: #9fb0c3;
+  --card: #141c27;
+  --accent: #5eead4;
+  --border: #233041;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 32px 20px 48px; }
+.heading { margin: 6px 0 14px; font-weight: 700; letter-spacing: .2px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 6px;
+}
+
+.card__title { margin: 0; font-size: 16px; }
+.card__price { margin: 0; color: var(--muted); font-size: 14px; }
+
+.btn {
+  margin-top: 6px;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--accent);
+  color: #05211d;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn[disabled] { opacity: .6; cursor: not-allowed; }
+
+.divider {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+.empty { color: var(--muted); margin: 0; }
